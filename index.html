@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Student Task Manager</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#todo">To-Do</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <h1>Welcome to Student Task Manager</h1>
+        <p>Organize your daily study tasks and stay productive.</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About</h2>
+        <p>
+            Student Task Manager is a simple web application that helps
+            students manage their daily study tasks. It also provides a
+            contact form for user feedback.
+        </p>
+    </section>
+
+    <!-- To-Do Section -->
+    <section id="todo" class="todo">
+        <h2>Study To-Do List</h2>
+
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="taskList"></ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Name"><br><br>
+
+            <input type="email" id="email" placeholder="Email"><br><br>
+
+            <input type="tel" id="phone" placeholder="Phone Number"><br><br>
+
+            <textarea id="message" placeholder="Message"></textarea><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Student Task Manager | Created by Arpita</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* Navigation */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#2c3e50;
+    padding:15px 40px;
+}
+
+nav h2{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Home */
+.home{
+    text-align:center;
+    background:#3498db;
+    color:white;
+    padding:60px 20px;
+}
+
+/* About */
+.about{
+    padding:30px;
+    text-align:center;
+}
+
+/* To-Do */
+.todo{
+    padding:30px;
+    text-align:center;
+}
+
+.todo input{
+    padding:10px;
+    width:250px;
+}
+
+.todo button{
+    padding:10px 15px;
+    background:#3498db;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.todo button:hover{
+    background:#2980b9;
+}
+
+#taskList{
+    margin-top:20px;
+    list-style:none;
+}
+
+#taskList li{
+    background:white;
+    width:300px;
+    margin:10px auto;
+    padding:10px;
+    border-radius:5px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Contact */
+.contact{
+    padding:30px;
+    text-align:center;
+}
+
+form{
+    display:grid;
+    gap:10px;
+    max-width:400px;
+    margin:auto;
+}
+
+form input,
+form textarea{
+    padding:10px;
+}
+
+form button{
+    padding:10px;
+    background:green;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+form button:hover{
+    background:darkgreen;
+}
+
+/* Footer */
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        flex-direction:column;
+        margin-top:10px;
+    }
+
+    nav ul li{
+        margin:10px 0;
+    }
+
+    .todo input{
+        width:90%;
+        margin-bottom:10px;
+    }
+
+    .todo button{
+        width:90%;
+    }
+
+    #taskList li{
+        width:90%;
+    }
+}
